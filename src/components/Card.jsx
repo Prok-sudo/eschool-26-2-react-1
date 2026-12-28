@@ -1,7 +1,6 @@
-
-function Card({ title, description, color, children }) {
+function Card({ title, description, children }) {
   return (
-    <div style={{ backgroundColor: color, padding: '15px', borderRadius: '10px' }}>
+    <div className="card">
       <h3>{title}</h3>
       <p>{description}</p>
       {children}

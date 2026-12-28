@@ -6,12 +6,7 @@ function CardList({ cards }) {
   }
 
   return (
-    <div style={{
-      display: 'grid',
-      gridTemplateColumns: 'repeat(3, 1fr)',
-      gap: '15px',
-      padding: '20px'
-    }}>
+    <div className="card-list">
       {cards.map(card => (
         <Card
           key={card.id}
