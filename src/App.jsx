@@ -1,7 +1,7 @@
-
 import Header from './components/Header';
 import Container from './components/Container';
 import Card from './components/Card';
+import BookOrder from './components/BookOrder';
 
 function App() {
   return (
@@ -38,6 +38,8 @@ function App() {
 
         <Card title="Git" description="Система контроля версий" color="#ffedd5" />
       </div>
+
+      <BookOrder />
     </div>
   );
 }
